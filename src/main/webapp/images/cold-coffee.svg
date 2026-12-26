@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3e2723"/>
+      <stop offset="100%" stop-color="#a16207"/>
+    </linearGradient>
+    <linearGradient id="coffee" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d6b496"/>
+      <stop offset="55%" stop-color="#8d5524"/>
+      <stop offset="100%" stop-color="#4e2a13"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <ellipse cx="400" cy="462" rx="125" ry="26" fill="rgba(0,0,0,0.35)"/>
+  <rect x="425" y="75" width="16" height="190" rx="8" fill="#ea580c" transform="rotate(14 433 170)"/>
+  <path d="M295 165 L505 165 L470 445 L330 445 Z" fill="#ffffff" fill-opacity="0.22" stroke="#f5f5f4" stroke-width="8"/>
+  <path d="M308 195 L492 195 L462 434 L338 434 Z" fill="url(#coffee)"/>
+  <path d="M332 230 Q395 270 345 320 Q430 345 390 410" fill="none" stroke="#3e2723" stroke-width="10" stroke-linecap="round"/>
+  <ellipse cx="400" cy="188" rx="94" ry="24" fill="#fffbeb"/>
+  <circle cx="385" cy="160" r="38" fill="#fef3c7" stroke="#fde68a" stroke-width="3"/>
+  <path d="M365 142 Q395 165 412 145" fill="none" stroke="#5c2b12" stroke-width="8" stroke-linecap="round"/>
+  <rect x="348" y="255" width="38" height="34" rx="8" fill="rgba(255,255,255,0.32)" transform="rotate(-14 367 272)"/>
+  <rect x="415" y="295" width="34" height="30" rx="7" fill="rgba(255,255,255,0.28)" transform="rotate(18 432 310)"/>
+  <text x="400" y="542" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="800" fill="#ffedd5">Iced Cold Coffee</text>
+</svg>

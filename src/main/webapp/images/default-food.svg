@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFF3E0"/>
+      <stop offset="100%" stop-color="#FFE0B2"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#bg)"/>
+  <circle cx="300" cy="185" r="95" fill="#FFFFFF" stroke="#FDBA74" stroke-width="8"/>
+  <circle cx="300" cy="185" r="68" fill="#FFF7ED" stroke="#FED7AA" stroke-width="3"/>
+  <path d="M270 185c0-18 13-32 30-32s30 14 30 32" fill="#EA580C"/>
+  <rect x="262" y="185" width="76" height="8" rx="4" fill="#C2410C"/>
+  <circle cx="300" cy="148" r="6" fill="#C2410C"/>
+  <text x="300" y="330" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" fill="#9A3412">FoodieHub Fresh Meal</text>
+</svg>
